@@ -1,4 +1,4 @@
-Simulation_name Les Mureaux
+Simulation_name MH_Mureaux_INIT0_22mm2h
 Start_date 12/09/2015
 Start_time 00:05:00
 End_date 12/09/2015

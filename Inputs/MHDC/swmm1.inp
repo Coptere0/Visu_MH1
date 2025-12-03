@@ -31,7 +31,7 @@ MIN_SLOPE            0
 
 [FILES]
 
-SAVE HOTSTART "Inputs\MHDC\hot1.hsf"
+SAVE HOTSTART "Inputs/MHDC/hot1.hsf"
 
 [JUNCTIONS]
 ;;
