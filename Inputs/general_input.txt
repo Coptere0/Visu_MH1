@@ -1,0 +1,16 @@
+Simulation_name Les Mureaux
+Start_date 12/09/2015
+Start_time 00:05:00
+End_date 12/09/2015
+End_time 10:00:00
+total_duration 5.
+loop_duration 0.05
+Surface_module 1
+Surface_File Inputs/Surface_input_22mm_2h.txt
+Drainage_module 1
+Drainage_File Inputs/Drainage_input.txt
+Infiltration_module 1
+Infiltration_File Inputs/Infiltration_input.txt
+Green_roof_module 0
+Green_roof_File Inputs/GreenRoof_input.txt
+Evapotranspiration_module 0
